@@ -193,7 +193,7 @@
   .g-card { position: relative; flex: none; width: clamp(260px, 30vw, 420px); aspect-ratio: 4/5; border-radius: 24px; overflow: hidden; margin: 0;
     box-shadow: 0 30px 60px -30px rgba(0,0,0,.8), 0 0 0 1px rgba(255,255,255,.07); }
   .g-card.wide { width: clamp(320px, 46vw, 640px); }
-  .g-card img { width: 100%; height: 100%; object-fit: cover; pointer-events: none; scale: 1.12; will-change: transform; }
+  .g-card img { width: 100%; height: 100%; object-fit: cover; pointer-events: none; scale: 1.05; will-change: transform; }
   .g-card figcaption { position: absolute; left: 16px; bottom: 16px; right: 16px; display: flex; justify-content: space-between; align-items: center; gap: 10px;
     font: 600 12px/1.2 var(--display); letter-spacing: .06em; color: #fff; }
   .g-card figcaption span { padding: 8px 12px; border-radius: 999px; background: rgba(11,10,11,.55); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
@@ -485,7 +485,7 @@
         <figure class="g-card wide"><img src="assets/g-room.jpg" alt="The full podcast set: curved white two-seater sofa, two boom-arm mics, marble feature wall and track lighting" loading="lazy" /><figcaption><span>Podcast set · 2-seater</span><b>01</b></figcaption></figure>
         <figure class="g-card"><img src="assets/g-mic.jpg" alt="Close-up of a black broadcast microphone on a boom arm" loading="lazy" /><figcaption><span>Broadcast mics</span><b>02</b></figcaption></figure>
         <figure class="g-card"><img src="assets/g-armchair.jpg" alt="The talking-head set: white armchair with a boom-arm microphone beside the marble wall" loading="lazy" /><figcaption><span>Talking-head set · 1-seater</span><b>03</b></figcaption></figure>
-        <figure class="g-card wide"><img src="assets/talking-head-set.webp" alt="Wide view of the talking-head set with armchair, coffee table, mic and lit shelving" loading="lazy" /><figcaption><span>Talking-head set · wide</span><b>04</b></figcaption></figure>
+        <figure class="g-card wide"><img src="assets/g-talking-wide.jpg" alt="Wide view of the talking-head set with armchair, coffee table, mic and lit shelving" loading="lazy" /><figcaption><span>Talking-head set · wide</span><b>04</b></figcaption></figure>
         <figure class="g-card"><img src="assets/g-details.jpg" alt="Coffee table styling: a plant, a black knot sculpture and books" loading="lazy" /><figcaption><span>The details</span><b>05</b></figcaption></figure>
         <figure class="g-card"><img src="assets/g-cushions.jpg" alt="Boucle sofa with purple and black patterned cushions" loading="lazy" /><figcaption><span>Lounge seating</span><b>06</b></figcaption></figure>
         <figure class="g-card"><img src="assets/g-shelf.jpg" alt="Lit shelving with cameras, plants and a crown artwork" loading="lazy" /><figcaption><span>Warm, lit shelving</span><b>07</b></figcaption></figure>
@@ -859,7 +859,7 @@ function updateGallery() {
   const min = gMin(), k = min ? Math.max(0, Math.min(1, gx / min)) : 0;
   gBar.style.transform = `translateX(${(k * 233).toFixed(1)}%)`;
   if (!reduce) for (const im of gImgs) { const r = im.parentElement.getBoundingClientRect(); if (r.right < 0 || r.left > innerWidth) continue;
-    im.style.transform = `translate3d(${(((r.left + r.width / 2) / innerWidth - .5) * -30).toFixed(1)}px,0,0)`; }
+    im.style.transform = `translate3d(${(((r.left + r.width / 2) / innerWidth - .5) * -18).toFixed(1)}px,0,0)`; }
 }
 
 /* reveals */
